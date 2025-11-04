@@ -1,0 +1,11 @@
+{
+  "type": "record",
+  "name": "PedidoEvent",
+  "namespace": "com.example.avro",
+  "fields": [
+    { "name": "pedidoId", "type": "long" },
+    { "name": "cliente",  "type": "string" },
+    { "name": "importe",  "type": "double" },
+    { "name": "estado",   "type": "string" }
+  ]
+}
