@@ -1,6 +1,6 @@
 package com.scalian.main.service;
 
-import com.scalian.main.domain.PedidoEvent;
+import com.scalian.main.domain.events.PedidoEvent;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.kafka.core.KafkaTemplate;
 import org.springframework.kafka.support.SendResult;

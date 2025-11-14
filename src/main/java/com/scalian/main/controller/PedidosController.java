@@ -2,7 +2,7 @@ package com.scalian.main.controller;
 
 import java.math.BigDecimal;
 
-import com.scalian.main.domain.PedidoEvent;
+import com.scalian.main.domain.events.PedidoEvent;
 import com.scalian.main.service.PedidoProducer;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

@@ -17,7 +17,7 @@
     <description>Curso Testing</description>
 
     <properties>
-        <java.version>17</java.version>
+        <java.version>21</java.version>
         <!-- Avro version (API + plugin) -->
         <avro.version>1.11.3</avro.version>
         <!-- Confluent Platform BOM -->
@@ -94,14 +94,14 @@
             <artifactId>jackson-databind</artifactId>
         </dependency>
 
-        <!-- Avro API -->
+        <!-- Avro API (Ya estaba presente) -->
         <dependency>
             <groupId>org.apache.avro</groupId>
             <artifactId>avro</artifactId>
             <version>${avro.version}</version>
         </dependency>
 
-        <!-- Confluent Avro Serializer (sin versión: la pone el BOM) -->
+        <!-- Confluent Avro Serializer (Ya estaba presente, sin versión: la pone el BOM) -->
         <dependency>
             <groupId>io.confluent</groupId>
             <artifactId>kafka-avro-serializer</artifactId>
@@ -160,7 +160,7 @@
                 </configuration>
             </plugin>
 
-            <!-- Generación de clases desde .avsc -->
+            <!-- 🔄 Avro Maven Plugin para generar clases a partir de .avsc -->
             <plugin>
                 <groupId>org.apache.avro</groupId>
                 <artifactId>avro-maven-plugin</artifactId>

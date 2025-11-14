@@ -4,7 +4,7 @@ package com.scalian.main.controller;
 import java.math.BigDecimal;
 import java.util.Map;
 
-import com.scalian.main.domain.PedidoEvent;
+import com.scalian.main.domain.events.PedidoEvent;
 import com.scalian.main.domain.events.PedidoEvent;
 import com.scalian.main.service.PedidoAvroProducer;
 import org.springframework.http.ResponseEntity;

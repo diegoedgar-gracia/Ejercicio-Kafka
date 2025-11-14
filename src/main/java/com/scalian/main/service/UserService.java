@@ -12,7 +12,7 @@ import java.util.regex.Pattern;
 @Service
 public class UserService {
 
-    private static final Pattern DNI_PATTERN = Pattern.compile("^[0-9][A-Z]{8}$");
+    private static final Pattern DNI_PATTERN = Pattern.compile("^[0-9]{8}[A-Z]$");
 
     private final UserRepository repository;
 

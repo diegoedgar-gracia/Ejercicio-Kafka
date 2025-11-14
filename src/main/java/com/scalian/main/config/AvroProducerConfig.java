@@ -1,7 +1,7 @@
 package com.scalian.main.config;
 
 import java.util.Map;
-import com.scalian.main.domain.PedidoEvent;
+import com.scalian.main.domain.events.PedidoEvent;
 import org.apache.kafka.clients.producer.ProducerConfig;
 import org.apache.kafka.common.serialization.StringSerializer;
 import org.springframework.beans.factory.annotation.Value;
